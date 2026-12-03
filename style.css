@@ -245,6 +245,14 @@ body.darktheme .see:hover {
     backdrop-filter: blur(24px);
 }
 
+body.framex .header {
+    margin-top: 32px;
+}
+
+body.framex .header::before {
+    top: 32px;
+}
+
 .hdtxt {
     margin-left: auto;
     margin-right: -8px;
