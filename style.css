@@ -246,12 +246,7 @@ body.darktheme .see:hover {
 }
 
 body.framex .header {
-    padding-top: 32px;
     margin-top: 32px;
-    top: 32px !important;
-}
-
-body.framex .header::before {
     top: 32px !important;
 }
 
