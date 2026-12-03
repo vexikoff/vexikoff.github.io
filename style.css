@@ -250,10 +250,6 @@ body.framex .header {
     /* top: 32px !important; */
 }
 
-body.framex .header::before {
-    top: 32px;
-}
-
 .hdtxt {
     margin-left: auto;
     margin-right: -8px;
