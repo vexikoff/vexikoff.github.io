@@ -247,6 +247,7 @@ body.darktheme .see:hover {
 
 body.framex .header {
     margin-top: 32px;
+    top: 32px;
 }
 
 body.framex .header::before {
